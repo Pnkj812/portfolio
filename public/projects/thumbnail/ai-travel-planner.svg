@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title description">
+  <title id="title">AI Travel Planner</title>
+  <desc id="description">Project cover for AI Travel Planner</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a2e"/>
+      <stop offset="1" stop-color="#00ef70"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="965" cy="150" r="230" fill="#ffffff" opacity=".08"/>
+  <path d="M120 555C310 380 430 655 630 470s300-95 450-260" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="24 28" opacity=".55"/>
+  <circle cx="120" cy="555" r="22" fill="#00ef70" stroke="#fff" stroke-width="8"/>
+  <path d="M1060 180l-58 124-16-58-59-17z" fill="#fff"/>
+  <text x="100" y="260" fill="#fff" font-family="Arial, sans-serif" font-size="82" font-weight="700">AI TRAVEL</text>
+  <text x="100" y="350" fill="#fff" font-family="Arial, sans-serif" font-size="82" font-weight="700">PLANNER</text>
+  <text x="104" y="410" fill="#d8ffe8" font-family="Arial, sans-serif" font-size="28">Plan smarter. Travel better.</text>
+</svg>

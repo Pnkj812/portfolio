@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1080" viewBox="0 0 2048 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Campus Connect feed</title>
+  <desc id="desc">Campus Connect dashboard showing navigation, search, filters, and a job post.</desc>
+  <rect width="2048" height="1080" rx="24" fill="#f4f5f7"/>
+  <rect width="358" height="1080" rx="24" fill="#282261"/>
+  <rect y="24" width="358" height="1056" fill="#282261"/>
+
+  <rect x="34" y="44" width="58" height="58" rx="17" fill="#7045ef"/>
+  <rect x="52" y="59" width="26" height="28" rx="3" fill="#fff"/>
+  <path d="M57 68h16M59 72h12M60 76h10" stroke="#7045ef" stroke-width="2"/>
+  <text x="106" y="66" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700">Campus</text>
+  <text x="106" y="101" fill="#9f82ff" font-family="Arial, sans-serif" font-size="29" font-weight="700">Connect</text>
+
+  <rect x="22" y="168" width="312" height="64" rx="20" fill="#44348f" stroke="#654bd1" stroke-width="2"/>
+  <g fill="none" stroke="#b9aceb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 201l11-10 11 10v14H44zM51 215v-9h8v9"/>
+    <circle cx="54" cy="270" r="10"/><path d="M62 278l8 8"/>
+    <rect x="44" y="329" width="21" height="21" rx="3"/><path d="M49 339h11M54 334v11"/>
+    <path d="M44 407c0-8 6-14 14-14s14 6 14 14-6 14-14 14c-4 0-8-1-11-4l-6 3 2-7c-1-2-1-4-1-6z"/>
+    <path d="M54 468c0-8 6-14 14-14s14 6 14 14c0 5-3 9-7 12v7H61v-7c-4-3-7-7-7-12zM62 492h12"/>
+    <path d="M44 548c0-8 6-14 14-14s14 6 14 14v8l5 7H39l5-7zM53 568h10"/>
+  </g>
+  <g fill="#b9aceb" font-family="Arial, sans-serif" font-size="22" font-weight="600">
+    <text x="85" y="208">Home</text><text x="85" y="278">Search</text><text x="85" y="347">Create</text>
+    <text x="85" y="416">Messages</text><text x="85" y="486">Q&amp;A</text><text x="85" y="556">Notifications</text>
+  </g>
+  <circle cx="310" cy="200" r="4" fill="#b795ff"/>
+  <line x1="22" y1="866" x2="334" y2="866" stroke="#443c7c" stroke-width="2"/>
+  <rect x="22" y="891" width="312" height="87" rx="20" fill="#332b70" stroke="#443a8a"/>
+  <rect x="40" y="910" width="51" height="50" rx="15" fill="#7045ef"/>
+  <text x="57" y="943" fill="#fff" font-family="Arial" font-size="20" font-weight="700">P</text>
+  <text x="106" y="931" fill="#fff" font-family="Arial" font-size="19" font-weight="700">Pankaj Singh</text>
+  <text x="106" y="957" fill="#9f82ff" font-family="Arial" font-size="17">@pankaj04</text>
+  <text x="80" y="1028" fill="#8e87b1" font-family="Arial" font-size="21">Logout</text>
+
+  <rect x="698" y="24" width="1004" height="84" rx="22" fill="#fff" stroke="#e1e3e8" stroke-width="2"/>
+  <rect x="721" y="40" width="52" height="52" rx="16" fill="#7c35ef"/>
+  <circle cx="746" cy="64" r="9" fill="none" stroke="#fff" stroke-width="3"/><path d="M753 71l8 8" stroke="#fff" stroke-width="3"/>
+  <text x="789" y="75" fill="#a5a8b4" font-family="Arial" font-size="21">Search students, posts...</text>
+  <rect x="1577" y="45" width="102" height="41" rx="17" fill="#7040e8"/>
+  <text x="1600" y="72" fill="#fff" font-family="Arial" font-size="18" font-weight="700">Search</text>
+
+  <g font-family="Arial" font-size="20" font-weight="700">
+    <rect x="698" y="132" width="96" height="52" rx="16" fill="#8c2fea"/><text x="723" y="165" fill="#fff">⚡ All</text>
+    <rect x="805" y="132" width="150" height="52" rx="16" fill="#fff" stroke="#e1e3e8"/><text x="829" y="165" fill="#596071">🚀 Projects</text>
+    <rect x="967" y="132" width="118" height="52" rx="16" fill="#fff" stroke="#e1e3e8"/><text x="990" y="165" fill="#596071">💼 Jobs</text>
+    <rect x="1097" y="132" width="151" height="52" rx="16" fill="#fff" stroke="#e1e3e8"/><text x="1121" y="165" fill="#596071">⭐ Reviews</text>
+  </g>
+
+  <rect x="698" y="218" width="1004" height="820" rx="20" fill="#fff" stroke="#e0e3e8" stroke-width="2"/>
+  <rect x="723" y="244" width="58" height="58" rx="15" fill="#7d35ed"/>
+  <text x="739" y="281" fill="#fff" font-family="Arial" font-size="24">PS</text>
+  <text x="800" y="267" fill="#182032" font-family="Arial" font-size="21" font-weight="700">Pankaj Singh</text>
+  <text x="800" y="293" fill="#a2a7b2" font-family="Arial" font-size="17">@pankaj04 · 14 May</text>
+  <rect x="1618" y="255" width="60" height="34" rx="12" fill="#d8f9e5"/>
+  <text x="1636" y="278" fill="#17843e" font-family="Arial" font-size="17" font-weight="700">Job</text>
+  <text x="722" y="342" fill="#182032" font-family="Arial" font-size="22" font-weight="700">Software Engineer – Freshers Hiring 2026 at Infosys</text>
+  <text x="722" y="380" fill="#747b89" font-family="Arial" font-size="19">Infosys is hiring fresh graduates and postgraduates for the role of Software Engineer.</text>
+  <text x="722" y="409" fill="#747b89" font-family="Arial" font-size="19">An excellent opportunity for MCA, B.Tech, and M.Tech students to begin their careers ...</text>
+  <text x="885" y="575" fill="#087fc4" font-family="Arial, sans-serif" font-size="126" font-weight="500">Infosys</text>
+  <rect x="1047" y="626" width="293" height="35" fill="#fff" stroke="#bbb"/>
+  <text x="1062" y="650" fill="#222" font-family="Arial" font-size="19" font-weight="700">WWW.CAREERPRISEHUB.COM</text>
+  <text x="735" y="820" fill="#0a5c99" font-family="Arial" font-size="63">Off Campus Hiring 2026</text>
+  <rect x="722" y="955" width="956" height="105" rx="18" fill="#ecfff3" stroke="#86e9ac"/>
+  <text x="740" y="994" fill="#1f2937" font-family="Arial" font-size="20" font-weight="700">Infosys</text>
+  <text x="740" y="1026" fill="#647184" font-family="Arial" font-size="17">Software Engineer · Bangalore, Hyderabad, Pune, Chennai</text>
+</svg>

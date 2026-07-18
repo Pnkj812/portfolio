@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title description">
+  <title id="title">Vignaharta Events</title>
+  <desc id="description">Project cover for Vignaharta Events</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35120d"/>
+      <stop offset="1" stop-color="#f28c28"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1020" cy="155" r="250" fill="#ffd47a" opacity=".18"/>
+  <path d="M900 230l24 72 76 2-60 45 22 73-62-42-63 42 23-73-60-45 76-2z" fill="#ffd47a" opacity=".85"/>
+  <path d="M760 590c85-150 330-150 415 0" fill="none" stroke="#ffd47a" stroke-width="18" stroke-linecap="round" opacity=".75"/>
+  <circle cx="830" cy="545" r="18" fill="#fff1cc"/>
+  <circle cx="970" cy="505" r="18" fill="#fff1cc"/>
+  <circle cx="1110" cy="545" r="18" fill="#fff1cc"/>
+  <text x="85" y="290" fill="#fff" font-family="Arial, sans-serif" font-size="70" font-weight="700">VIGNAHARTA</text>
+  <text x="85" y="380" fill="#fff" font-family="Arial, sans-serif" font-size="82" font-weight="700">EVENTS</text>
+  <text x="90" y="440" fill="#ffe2b5" font-family="Arial, sans-serif" font-size="28">Creating moments worth celebrating.</text>
+</svg>
